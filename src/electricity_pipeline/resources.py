@@ -30,7 +30,7 @@ class PostgresResource(ConfigurableResource):
 
     @property
     def connection_string(self) -> str:
-        return f"postgresql://{self.user}:{self.password}@{self.host}:{self.port}/{self.db_name}"
+        return f"postgresql+psycopg2://{self.user}:{self.password}@{self.host}:{self.port}/{self.db_name}"
 
     def get_engine(self, pool_size: int = 5, max_overflow: int = 10):
         return create_engine(

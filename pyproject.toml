@@ -16,12 +16,12 @@ dependencies = [
     "pandas",
     "python-dotenv",
     "tabulate",
-    "dagster-dg-cli>=1.12.18",
+    "dagster-dg-cli>=1.13.31",
     "bs4>=0.0.2",
     "lxml>=6.0.2",
-    "click==8.1.8",
-    "dagster-dbt>=0.28.19",
-    "dbt-postgres>=1.10.0",
+    "click",
+    "dagster-dbt>=0.29.31",
+    "dbt-postgres>=1.11.0",
 ]
 
 [tool.dagster]
@@ -46,7 +46,6 @@ packages = ["electricity_pipeline"]
 
 [dependency-groups]
 dev = [
-    "dagster-dg>=0.2.2",
     "pytest",
     "ruff",
     "ty>=0.0.23",
